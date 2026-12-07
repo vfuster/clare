@@ -1,0 +1,26 @@
+/* Tema escuro "Ardósia & Azul-céu" — única fonte das cores do app */
+:root {
+  --bg: #131a24;
+  --card: #1c2531;
+  --fill: #283342;
+  --line: #313a45;
+  --track: #3c4654;
+  --ink: #eef2f7;
+  --muted: #9daabb;
+  --acc: #a9c7e8;
+  --onacc: #0e2236;
+  --support: #ff8f7a;
+
+  --red: #ff9e94;
+  --red-bg: #40201e;
+  --red-soft: #e28b82;
+  --amber: #ebc879;
+  --amber-bg: #38301a;
+  --ok: #8fdbb8;
+  --ok-bg: #17342a;
+  --neutral: #586270;
+
+  --font: 'Quicksand', sans-serif;
+  --pad: 24px;
+  --tabbar-h: 88px;
+}
